@@ -1,0 +1,16 @@
+com\reto\reqres\tasks\ListUsers.class
+com\reto\reqres\interactions\ConsumeService$2.class
+com\reto\reqres\interactions\ConsumeService$1.class
+com\reto\reqres\runners\CucumberTestSuite.class
+com\reto\reqres\interactions\ConsumeService$3.class
+com\reto\reqres\interactions\ConsumeService.class
+com\reto\reqres\model\UserResponse.class
+com\reto\reqres\interactions\ConsumeService$4.class
+com\reto\reqres\stepdefinitions\ReqResStepDefinitions.class
+com\reto\reqres\tasks\CheckServiceHealth.class
+com\reto\reqres\tasks\DeleteUser.class
+com\reto\reqres\tasks\RegisterUser.class
+com\reto\reqres\questions\LastResponseBody.class
+com\reto\reqres\questions\LastResponseStatusCode.class
+com\reto\reqres\questions\UserDataMatches.class
+com\reto\reqres\tasks\UpdateUser.class

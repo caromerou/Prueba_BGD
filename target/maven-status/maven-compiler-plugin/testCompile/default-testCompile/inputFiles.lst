@@ -1,0 +1,12 @@
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\interactions\ConsumeService.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\model\UserResponse.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\questions\LastResponseBody.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\questions\LastResponseStatusCode.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\questions\UserDataMatches.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\runners\CucumberTestSuite.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\stepdefinitions\ReqResStepDefinitions.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\tasks\CheckServiceHealth.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\tasks\DeleteUser.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\tasks\ListUsers.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\tasks\RegisterUser.java
+C:\Users\USUARIO\Documents\proyectos\reto-reqres\src\test\java\com\reto\reqres\tasks\UpdateUser.java
